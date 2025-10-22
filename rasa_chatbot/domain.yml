@@ -1,0 +1,48 @@
+version: "3.1"
+
+intents:
+  - greet
+  - goodbye
+  - product_by_skin_type
+  - product_by_category
+  - product_by_ingredient
+  - product_by_brand
+  - product_by_price
+  - ask_alternative
+  - nlu_fallback
+
+entities:
+  - skin_type
+  - prod_ingredient
+  - prod_cat
+  - prod_brand
+
+slots:
+  skin_type: { type: text, mappings: [{type: from_entity, entity: skin_type}] }
+  prod_cat: { type: text, mappings: [{type: from_entity, entity: prod_cat}] }
+  excluded_ids: { type: list, initial_value:, mappings: [{type: custom}] }
+
+responses:
+  utter_greet:
+  - text: "Halo! Saya asisten skincare Anda. Ada yang bisa saya bantu?"
+  utter_goodbye:
+  - text: "Senang bisa membantu! Sampai jumpa."
+  utter_ask_skin_type:
+  - text: "Tentu, apa jenis kulit Anda (misalnya: berminyak, kering)?"
+  utter_ask_skin_concern:
+  - text: "Tentu, apa masalah kulit yang ingin Anda atasi (misalnya: jerawat, pori-pori)?"
+  utter_no_more_products:
+  - text: "Maaf, sepertinya saya sudah tidak punya rekomendasi lain yang sesuai."
+  utter_search_other:
+  - text: "Baik, saya akan mencari produk lain untuk Anda."
+  utter_nlu_fallback:
+  - text: "Maaf, saya kurang mengerti. Bisa coba katakan dengan cara lain?"
+
+actions:
+  - action_get_skincare_recommendation
+
+forms:
+  recommendation_form:
+    required_slots:
+      - skin_type
+      - prod_cat

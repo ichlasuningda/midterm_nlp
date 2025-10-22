@@ -1,0 +1,61 @@
+version: "3.1"
+
+stories:
+- story: Jalur rekomendasi sukses dengan informasi lengkap di awal
+  steps:
+  - intent: greet
+  - action: utter_greet
+  - intent: product_by_category
+    entities:
+    - jenis_skincare: "serum"
+  - intent: product_by_skin_type
+    entities:
+    - jenis_kulit: "berminyak"
+  - action: action_get_skincare_recommendation
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: Jalur pengumpulan informasi bertahap
+  steps:
+  - intent: product_by_category
+    entities:
+    - jenis_skincare: "toner"
+  - action: action_get_skincare_recommendation  # Bot mungkin akan menanyakan info lebih lanjut jika diperlukan, atau memberikan rekomendasi umum
+  # Dalam skenario ini, kita asumsikan bot perlu info lebih lanjut,
+  # tapi karena tidak ada form, kita bisa membuat action yang bertanya.
+  # Untuk simplisitas, kita asumsikan user memberikan info tambahan.
+  - intent: product_by_skin_type
+    entities:
+    - jenis_kulit: "kering"
+  - action: action_get_skincare_recommendation
+  - intent: goodbye
+  - action: utter_goodbye
+
+- story: Jalur penolakan dan permintaan rekomendasi lain
+  steps:
+  - intent: product_by_brand
+    entities:
+    - brand: "avoskin"
+  - action: action_get_skincare_recommendation
+  - intent: ask_alternative  # Pengguna tidak tertarik dengan rekomendasi pertama
+  - action: utter_search_other
+  - intent: ask_alternative
+  - action: action_query_similar_skincare # Aksi ini akan mencari produk lain
+  - intent: affirm # Pengguna setuju dengan rekomendasi kedua
+  - action: utter_terima_kasih
+
+- story: Jalur penolakan berulang kali
+  steps:
+  - intent: minta_rekomendasi
+    entities:
+    - jenis_skincare: "serum"
+    - jenis_kulit: "kombinasi"
+  - action: action_query_skincare
+  - intent: ask_alternative
+  - action: utter_maaf_tidak_cocok
+  - intent: ask_alternative
+  - action: action_query_similar_skincare
+  - intent: ask_alternative 
+  - action: utter_maaf_tidak_cocok
+  - intent: ask_alternative
+  - action: utter_no_more_products # Mencoba lagi, mungkin hasilnya kosong

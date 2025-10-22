@@ -1,0 +1,836 @@
+﻿text,intent
+Hi,greeting
+Hi min,greeting
+Hi kak,greeting
+Halo,greeting
+Halo min,greeting
+Halo kak,greeting
+Hai,greeting
+Hai min,greeting
+Hai kak,greeting
+Pagi,greeting
+Pagi min,greeting
+Pagi kak,greeting
+Selamat pagi,greeting
+Siang,greeting
+Siang min,greeting
+Siang kak,greeting
+Selamat siang,greeting
+Sore,greeting
+Sore min,greeting
+Sore kak,greeting
+Selamat sore,greeting
+Malam,greeting
+Malam min,greeting
+Malam kak,greeting
+Selamat malam,greeting
+P,greeting
+Permisi,greeting
+Permisi min,greeting
+Permisi kak,greeting
+Admin mau tanya,greeting
+Permisi kak mau tanya,greeting
+Halo admin,greeting
+Halo min mau tanya,greeting
+Halo kak mau tanya,greeting
+Kak tanya,greeting
+Min tanya,greeting
+Mimin mau tanya,greeting
+Mimin tanya dong,greeting
+Met pagi,greeting
+Met siang,greeting
+Met sore,greeting
+Met malam,greeting
+Haloo,greeting
+Assalamualaikum,greeting
+Salam,greeting
+Hello,greeting
+Tes,greeting
+Test,greeting
+Woi,greeting
+Hey,greeting
+Cari skincare kulit berminyak,product_by_skin_type
+Rekomendasi skincare kulit berminyak,product_by_skin_type
+Rekomendasi buat kulit beminyak,product_by_skin_type
+Produk buat kulit berminyak apa ya?,product_by_skin_type
+Yang cocok buat kulit berminyak apa ya?,product_by_skin_type
+Kulit berminyak cocok pakai apa,product_by_skin_type
+"Tipe kulit saya berminyak, tolong rekomendasinya",product_by_skin_type
+Cari skinker kulit berminyak,product_by_skin_type
+Rekomendasi skinker kulit berminyak,product_by_skin_type
+Produk yang bagus buat kulit berminyak,product_by_skin_type
+Rekomendasi produk buat kulit berminyak,product_by_skin_type
+Kulitku berminyak,product_by_skin_type
+Skincare buat kulit berminyak,product_by_skin_type
+Skinker buat kulit berminyak,product_by_skin_type
+Cariin produk buat kulit berminyak,product_by_skin_type
+Cariin skincare buat kulit berminyak,product_by_skin_type
+Cariin skinker buat kulit berminyak,product_by_skin_type
+Saya butuh skincare untuk kulit berminyak,product_by_skin_type
+Saya butuh kinker untuk kulit berminyak,product_by_skin_type
+Butuh skincare kulit berminyak,product_by_skin_type
+Butuh skinker kulit berminyak,product_by_skin_type
+Tolong rekomendasikan skincare untuk kulit berminyak,product_by_skin_type
+Tolong rekomendasikan skinker untuk kulit berminyak,product_by_skin_type
+Kulit berminyak,product_by_skin_type
+Kulit saya berminyak,product_by_skin_type
+Cari skincare kulit oily,product_by_skin_type
+Rekomendasi skincare kulit oily,product_by_skin_type
+Rekomendasi buat kulit oily,product_by_skin_type
+Produk buat kulit oily apa ya?,product_by_skin_type
+Yang cocok buat kulit oily apa ya?,product_by_skin_type
+Kulit oily cocok pakai apa,product_by_skin_type
+"Tipe kulit saya oily, tolong rekomendasinya",product_by_skin_type
+Cari skinker kulit oily,product_by_skin_type
+Rekomendasi skinker kulit oily,product_by_skin_type
+Produk yang bagus buat kulit oily,product_by_skin_type
+Rekomendasi produk buat kulit oily,product_by_skin_type
+Kulitku oily,product_by_skin_type
+Skincare buat kulit oily,product_by_skin_type
+Skinker buat kulit oily,product_by_skin_type
+Cariin produk buat kulit oily,product_by_skin_type
+Cariin skincare buat kulit oily,product_by_skin_type
+Cariin skinker buat kulit oily,product_by_skin_type
+Saya butuh skincare untuk kulit oily,product_by_skin_type
+Saya butuh kinker untuk kulit oily,product_by_skin_type
+Butuh skincare kulit oily,product_by_skin_type
+Butuh skinker kulit oily,product_by_skin_type
+Tolong rekomendasikan skincare untuk kulit oily,product_by_skin_type
+Tolong rekomendasikan skinker untuk kulit oily,product_by_skin_type
+Kulit oily,product_by_skin_type
+Kulit saya oily,product_by_skin_type
+Cari skincare kulit kering,product_by_skin_type
+Rekomendasi skincare kulit kering,product_by_skin_type
+Rekomendasi buat kulit kering,product_by_skin_type
+Produk buat kulit kering apa ya?,product_by_skin_type
+Yang cocok buat kulit kering apa ya?,product_by_skin_type
+Kulit kering cocok pakai apa,product_by_skin_type
+"Tipe kulit saya kering, tolong rekomendasinya",product_by_skin_type
+Cari skinker kulit kering,product_by_skin_type
+Rekomendasi skinker kulit kering,product_by_skin_type
+Produk yang bagus buat kulit kering,product_by_skin_type
+Rekomendasi produk buat kulit kering,product_by_skin_type
+Kulitku kering,product_by_skin_type
+Skincare buat kulit kering,product_by_skin_type
+Skinker buat kulit kering,product_by_skin_type
+Cariin produk buat kulit kering,product_by_skin_type
+Cariin skincare buat kulit kering,product_by_skin_type
+Cariin skinker buat kulit kering,product_by_skin_type
+Saya butuh skincare untuk kulit kering,product_by_skin_type
+Saya butuh kinker untuk kulit kering,product_by_skin_type
+Butuh skincare kulit kering,product_by_skin_type
+Butuh skinker kulit kering,product_by_skin_type
+Tolong rekomendasikan skincare untuk kulit kering,product_by_skin_type
+Tolong rekomendasikan skinker untuk kulit kering,product_by_skin_type
+Kulit kering,product_by_skin_type
+Kulit saya kering,product_by_skin_type
+Cari skincare kulit normal,product_by_skin_type
+Rekomendasi skincare kulit normal,product_by_skin_type
+Rekomendasi buat kulit normal,product_by_skin_type
+Produk buat kulit normal apa ya?,product_by_skin_type
+Yang cocok buat kulit normal apa ya?,product_by_skin_type
+Kulit normal cocok pakai apa,product_by_skin_type
+"Tipe kulit saya normal, tolong rekomendasinya",product_by_skin_type
+Cari skinker kulit normal,product_by_skin_type
+Rekomendasi skinker kulit normal,product_by_skin_type
+Produk yang bagus buat kulit normal,product_by_skin_type
+Rekomendasi produk buat kulit normal,product_by_skin_type
+Kulitku normal,product_by_skin_type
+Skincare buat kulit normal,product_by_skin_type
+Skinker buat kulit normal,product_by_skin_type
+Cariin produk buat kulit normal,product_by_skin_type
+Cariin skincare buat kulit normal,product_by_skin_type
+Cariin skinker buat kulit normal,product_by_skin_type
+Saya butuh skincare untuk kulit normal,product_by_skin_type
+Saya butuh kinker untuk kulit normal,product_by_skin_type
+Butuh skincare kulit normal,product_by_skin_type
+Butuh skinker kulit normal,product_by_skin_type
+Tolong rekomendasikan skincare untuk kulit normal,product_by_skin_type
+Tolong rekomendasikan skinker untuk kulit normal,product_by_skin_type
+Kulit normal,product_by_skin_type
+Kulit saya normal,product_by_skin_type
+Cari skincare kulit kombinasi,product_by_skin_type
+Rekomendasi skincare kulit kombinasi,product_by_skin_type
+Rekomendasi buat kulit kombinasi,product_by_skin_type
+Produk buat kulit kombinasi apa ya?,product_by_skin_type
+Yang cocok buat kulit kombinasi apa ya?,product_by_skin_type
+Kulit kombinasi cocok pakai apa,product_by_skin_type
+"Tipe kulit saya kombinasi, tolong rekomendasinya",product_by_skin_type
+Cari skinker kulit kombinasi,product_by_skin_type
+Rekomendasi skinker kulit kombinasi,product_by_skin_type
+Produk yang bagus buat kulit kombinasi,product_by_skin_type
+Rekomendasi produk buat kulit kombinasi,product_by_skin_type
+Kulitku kombinasi,product_by_skin_type
+Skincare buat kulit kombinasi,product_by_skin_type
+Skinker buat kulit kombinasi,product_by_skin_type
+Cariin produk buat kulit kombinasi,product_by_skin_type
+Cariin skincare buat kulit kombinasi,product_by_skin_type
+Cariin skinker buat kulit kombinasi,product_by_skin_type
+Saya butuh skincare untuk kulit kombinasi,product_by_skin_type
+Saya butuh kinker untuk kulit kombinasi,product_by_skin_type
+Butuh skincare kulit kombinasi,product_by_skin_type
+Butuh skinker kulit kombinasi,product_by_skin_type
+Tolong rekomendasikan skincare untuk kulit kombinasi,product_by_skin_type
+Tolong rekomendasikan skinker untuk kulit kombinasi,product_by_skin_type
+Kulit kombinasi,product_by_skin_type
+Kulit saya kombinasi,product_by_skin_type
+Rekomendasi serum,product_by_category
+Tolong rekomendasikan serum dong!,product_by_category
+Rekomendasi serum yang bagus dong!,product_by_category
+Cari serum,product_by_category
+Tolong carikan serum,product_by_category
+Aku butuh serum,product_by_category
+Saya butuh serum,product_by_category
+Ada rekomendasi serum?,product_by_category
+Serum yang bagus,product_by_category
+Butuh serum,product_by_category
+Serum yang oke,product_by_category
+Ada rekomendasi serum yang bagus nggak?,product_by_category
+Serum dong,product_by_category
+Serum yang bagus dong,product_by_category
+Spill serum yang oke,product_by_category
+Rekomendasi sunscreen,product_by_category
+Tolong rekomendasikan sunscreen dong!,product_by_category
+Rekomendasi sunscreen yang bagus dong!,product_by_category
+Cari sunscreen,product_by_category
+Tolong carikan sunscreen,product_by_category
+Aku butuh sunscreen,product_by_category
+Saya butuh sunscreen,product_by_category
+Ada rekomendasi sunscreen?,product_by_category
+sunscreen yang bagus,product_by_category
+Butuh sunscreen,product_by_category
+sunscreen yang oke,product_by_category
+Ada rekomendasi sunscreen yang bagus nggak?,product_by_category
+sunscreen dong,product_by_category
+sunscreen yang bagus dong,product_by_category
+Spill sunscreen yang oke,product_by_category
+Rekomendasi moisturizer,product_by_category
+Tolong rekomendasikan moisturizer dong!,product_by_category
+Rekomendasi moisturizer yang bagus dong!,product_by_category
+Cari moisturizer,product_by_category
+Tolong carikan moisturizer,product_by_category
+Aku butuh moisturizer,product_by_category
+Saya butuh moisturizer,product_by_category
+Ada rekomendasi moisturizer?,product_by_category
+moisturizer yang bagus,product_by_category
+Butuh moisturizer,product_by_category
+moisturizer yang oke,product_by_category
+Ada rekomendasi moisturizer yang bagus nggak?,product_by_category
+moisturizer dong,product_by_category
+moisturizer yang bagus dong,product_by_category
+Spill moisturizer yang oke,product_by_category
+Rekomendasi facialwash,product_by_category
+Tolong rekomendasikan facialwash dong!,product_by_category
+Rekomendasi facialwash yang bagus dong!,product_by_category
+Cari facialwash,product_by_category
+Tolong carikan facialwash,product_by_category
+Aku butuh facialwash,product_by_category
+Saya butuh facialwash,product_by_category
+Ada rekomendasi facialwash?,product_by_category
+facialwash yang bagus,product_by_category
+Butuh facialwash,product_by_category
+facialwash yang oke,product_by_category
+Ada rekomendasi facialwash yang bagus nggak?,product_by_category
+facialwash dong,product_by_category
+facialwash yang bagus dong,product_by_category
+Spill facialwash yang oke,product_by_category
+Rekomendasi niacinamide,product_by_ingredient
+Rekomendasi produk yang ada niacinamide,product_by_ingredient
+Rekomendasi produk dengan kandungan niacinamide,product_by_ingredient
+Produk yang ada niacinamide,product_by_ingredient
+Produk yang ada kandungan niacinamide,product_by_ingredient
+Cari produk niacinamide,product_by_ingredient
+Cari produk yang ada niacinamide,product_by_ingredient
+Cari produk yang mengandung niacinamide,product_by_ingredient
+Rekomendasi serum niacinamide,product_by_ingredient
+Produk niacinamide,product_by_ingredient
+Skincare yang ada niacinamide,product_by_ingredient
+Skinker yang ada niacinamide,product_by_ingredient
+Toner niacinamide,product_by_ingredient
+Skincare dengan niacinamide,product_by_ingredient
+Skinker dengan niacinamide,product_by_ingredient
+Rekomendasi vit c,product_by_ingredient
+Rekomendasi produk yang ada vit c,product_by_ingredient
+Rekomendasi produk dengan kandungan vit c,product_by_ingredient
+Produk yang ada vit c,product_by_ingredient
+Produk yang ada kandungan vit c,product_by_ingredient
+Cari produk vit c,product_by_ingredient
+Cari produk yang ada vit c,product_by_ingredient
+Cari produk yang mengandung vit c,product_by_ingredient
+Rekomendasi serum vit c,product_by_ingredient
+Produk vit c,product_by_ingredient
+Skincare yang ada vit c,product_by_ingredient
+Skinker yang ada vit c,product_by_ingredient
+Toner vit c,product_by_ingredient
+Skincare dengan vit c,product_by_ingredient
+Skinker dengan vit c,product_by_ingredient
+Rekomendasi AHA BHA,product_by_ingredient
+Rekomendasi produk yang ada AHA BHA,product_by_ingredient
+Rekomendasi produk dengan kandungan AHA BHA,product_by_ingredient
+Produk yang ada AHA BHA,product_by_ingredient
+Produk yang ada kandungan AHA BHA,product_by_ingredient
+Cari produk AHA BHA,product_by_ingredient
+Cari produk yang ada AHA BHA,product_by_ingredient
+Cari produk yang mengandung AHA BHA,product_by_ingredient
+Rekomendasi serum AHA BHA,product_by_ingredient
+Produk AHA BHA,product_by_ingredient
+Skincare yang ada AHA BHA,product_by_ingredient
+Skinker yang ada AHA BHA,product_by_ingredient
+Toner AHA BHA,product_by_ingredient
+Skincare dengan AHA BHA,product_by_ingredient
+Skinker dengan AHA BHA,product_by_ingredient
+Rekomendasi alpha arbutin,product_by_ingredient
+Rekomendasi produk yang ada alpha arbutin,product_by_ingredient
+Rekomendasi produk dengan kandungan alpha arbutin,product_by_ingredient
+Produk yang ada alpha arbutin,product_by_ingredient
+Produk yang ada kandungan alpha arbutin,product_by_ingredient
+Cari produk alpha arbutin,product_by_ingredient
+Cari produk yang ada alpha arbutin,product_by_ingredient
+Cari produk yang mengandung alpha arbutin,product_by_ingredient
+Rekomendasi serum alpha arbutin,product_by_ingredient
+Produk alpha arbutin,product_by_ingredient
+Skincare yang ada alpha arbutin,product_by_ingredient
+Skinker yang ada alpha arbutin,product_by_ingredient
+Toner alpha arbutin,product_by_ingredient
+Skincare dengan alpha arbutin,product_by_ingredient
+Skinker dengan alpha arbutin,product_by_ingredient
+Rekomendasi retinol,product_by_ingredient
+Rekomendasi produk yang ada retinol,product_by_ingredient
+Rekomendasi produk dengan kandungan retinol,product_by_ingredient
+Produk yang ada retinol,product_by_ingredient
+Produk yang ada kandungan retinol,product_by_ingredient
+Cari produk retinol,product_by_ingredient
+Cari produk yang ada retinol,product_by_ingredient
+Cari produk yang mengandung retinol,product_by_ingredient
+Rekomendasi serum retinol,product_by_ingredient
+Produk retinol,product_by_ingredient
+Skincare yang ada retinol,product_by_ingredient
+Skinker yang ada retinol,product_by_ingredient
+Toner retinol,product_by_ingredient
+Skincare dengan retinol,product_by_ingredient
+Skinker dengan retinol,product_by_ingredient
+Rekomendasi hyaluron acid,product_by_ingredient
+Rekomendasi produk yang ada hyaluron acid,product_by_ingredient
+Rekomendasi produk dengan kandungan hyaluron acid,product_by_ingredient
+Produk yang ada hyaluron acid,product_by_ingredient
+Produk yang ada kandungan hyaluron acid,product_by_ingredient
+Cari produk hyaluron acid,product_by_ingredient
+Cari produk yang ada hyaluron acid,product_by_ingredient
+Cari produk yang mengandung hyaluron acid,product_by_ingredient
+Rekomendasi serum hyaluron acid,product_by_ingredient
+Produk hyaluron acid,product_by_ingredient
+Skincare yang ada hyaluron acid,product_by_ingredient
+Skinker yang ada hyaluron acid,product_by_ingredient
+Toner hyaluron acid,product_by_ingredient
+Skincare dengan hyaluron acid,product_by_ingredient
+Skinker dengan hyaluron acid,product_by_ingredient
+Rekomendasi salicylic acid,product_by_ingredient
+Rekomendasi produk yang ada salicylic acid,product_by_ingredient
+Rekomendasi produk dengan kandungan salicylic acid,product_by_ingredient
+Produk yang ada salicylic acid,product_by_ingredient
+Produk yang ada kandungan salicylic acid,product_by_ingredient
+Cari produk salicylic acid,product_by_ingredient
+Cari produk yang ada salicylic acid,product_by_ingredient
+Cari produk yang mengandung salicylic acid,product_by_ingredient
+Rekomendasi serum salicylic acid,product_by_ingredient
+Produk salicylic acid,product_by_ingredient
+Skincare yang ada salicylic acid,product_by_ingredient
+Skinker yang ada salicylic acid,product_by_ingredient
+Toner salicylic acid,product_by_ingredient
+Skincare dengan salicylic acid,product_by_ingredient
+Skinker dengan salicylic acid,product_by_ingredient
+Rekomendasi centella,product_by_ingredient
+Rekomendasi produk yang ada centella,product_by_ingredient
+Rekomendasi produk dengan kandungan centella,product_by_ingredient
+Produk yang ada centella,product_by_ingredient
+Produk yang ada kandungan centella,product_by_ingredient
+Cari produk centella,product_by_ingredient
+Cari produk yang ada centella,product_by_ingredient
+Cari produk yang mengandung centella,product_by_ingredient
+Rekomendasi serum centella,product_by_ingredient
+Produk centella,product_by_ingredient
+Skincare yang ada centella,product_by_ingredient
+Skinker yang ada centella,product_by_ingredient
+Toner centella,product_by_ingredient
+Skincare dengan centella,product_by_ingredient
+Skinker dengan centella,product_by_ingredient
+cari produk dari avoskin,product_by_brand
+produk avoskin,product_by_brand
+saya mau produk avoskin,product_by_brand
+cari avoskin,product_by_brand
+avoskin dong,product_by_brand
+rekomendasi avoskin dong,product_by_brand
+rekomendasi produk avoskin,product_by_brand
+ada produk avoskin yang bagus nggak?,product_by_brand
+produk avoskin yang recommended apa ya?,product_by_brand
+recom produk avoskin,product_by_brand
+cari produk dari azarine,product_by_brand
+produk azarine,product_by_brand
+saya mau produk azarine,product_by_brand
+cari azarine,product_by_brand
+azarine dong,product_by_brand
+rekomendasi azarine dong,product_by_brand
+rekomendasi produk azarine,product_by_brand
+ada produk azarine yang bagus nggak?,product_by_brand
+produk azarine yang recommended apa ya?,product_by_brand
+recom produk azarine,product_by_brand
+cari produk dari biyu,product_by_brand
+produk biyu,product_by_brand
+saya mau produk biyu,product_by_brand
+cari biyu,product_by_brand
+biyu dong,product_by_brand
+rekomendasi biyu dong,product_by_brand
+rekomendasi produk biyu,product_by_brand
+ada produk biyu yang bagus nggak?,product_by_brand
+produk biyu yang recommended apa ya?,product_by_brand
+recom produk biyu,product_by_brand
+cari produk dari carasun,product_by_brand
+produk carasun,product_by_brand
+saya mau produk carasun,product_by_brand
+cari carasun,product_by_brand
+carasun dong,product_by_brand
+rekomendasi carasun dong,product_by_brand
+rekomendasi produk carasun,product_by_brand
+ada produk carasun yang bagus nggak?,product_by_brand
+produk carasun yang recommended apa ya?,product_by_brand
+recom produk carasun,product_by_brand
+cari produk dari dear me beauty,product_by_brand
+produk dear me beauty,product_by_brand
+saya mau produk dear me beauty,product_by_brand
+cari dear me beauty,product_by_brand
+dear me beauty dong,product_by_brand
+rekomendasi dear me beauty dong,product_by_brand
+rekomendasi produk dear me beauty,product_by_brand
+ada produk dear me beauty yang bagus nggak?,product_by_brand
+produk dear me beauty yang recommended apa ya?,product_by_brand
+recom produk dear me beauty,product_by_brand
+cari produk dari emina,product_by_brand
+produk emina,product_by_brand
+saya mau produk emina,product_by_brand
+cari emina,product_by_brand
+emina dong,product_by_brand
+rekomendasi emina dong,product_by_brand
+rekomendasi produk emina,product_by_brand
+ada produk emina yang bagus nggak?,product_by_brand
+produk emina yang recommended apa ya?,product_by_brand
+recom produk emina,product_by_brand
+cari produk dari erha,product_by_brand
+produk erha,product_by_brand
+saya mau produk erha,product_by_brand
+cari erha,product_by_brand
+erha dong,product_by_brand
+rekomendasi erha dong,product_by_brand
+rekomendasi produk erha,product_by_brand
+ada produk erha yang bagus nggak?,product_by_brand
+produk erha yang recommended apa ya?,product_by_brand
+recom produk erha,product_by_brand
+cari produk dari facetology,product_by_brand
+produk facetology,product_by_brand
+saya mau produk facetology,product_by_brand
+cari facetology,product_by_brand
+facetology dong,product_by_brand
+rekomendasi facetology dong,product_by_brand
+rekomendasi produk facetology,product_by_brand
+ada produk facetology yang bagus nggak?,product_by_brand
+produk facetology yang recommended apa ya?,product_by_brand
+recom produk facetology,product_by_brand
+cari produk dari for skin sake,product_by_brand
+produk for skin sake,product_by_brand
+saya mau produk for skin sake,product_by_brand
+cari for skin sake,product_by_brand
+for skin sake dong,product_by_brand
+rekomendasi for skin sake dong,product_by_brand
+rekomendasi produk for skin sake,product_by_brand
+ada produk for skin sake yang bagus nggak?,product_by_brand
+produk for skin sake yang recommended apa ya?,product_by_brand
+recom produk for skin sake,product_by_brand
+cari produk dari from this island,product_by_brand
+produk from this island,product_by_brand
+saya mau produk from this island,product_by_brand
+cari from this island,product_by_brand
+from this island dong,product_by_brand
+rekomendasi from this island dong,product_by_brand
+rekomendasi produk from this island,product_by_brand
+ada produk from this island yang bagus nggak?,product_by_brand
+produk from this island yang recommended apa ya?,product_by_brand
+recom produk from this island,product_by_brand
+cari produk dari glad2glow,product_by_brand
+produk glad2glow,product_by_brand
+saya mau produk glad2glow,product_by_brand
+cari glad2glow,product_by_brand
+glad2glow dong,product_by_brand
+rekomendasi glad2glow dong,product_by_brand
+rekomendasi produk glad2glow,product_by_brand
+ada produk glad2glow yang bagus nggak?,product_by_brand
+produk glad2glow yang recommended apa ya?,product_by_brand
+recom produk glad2glow,product_by_brand
+cari produk dari hale,product_by_brand
+produk hale,product_by_brand
+saya mau produk hale,product_by_brand
+cari hale,product_by_brand
+hale dong,product_by_brand
+rekomendasi hale dong,product_by_brand
+rekomendasi produk hale,product_by_brand
+ada produk hale yang bagus nggak?,product_by_brand
+produk hale yang recommended apa ya?,product_by_brand
+recom produk hale,product_by_brand
+cari produk dari haple,product_by_brand
+produk haple,product_by_brand
+saya mau produk haple,product_by_brand
+cari haple,product_by_brand
+haple dong,product_by_brand
+rekomendasi haple dong,product_by_brand
+rekomendasi produk haple,product_by_brand
+ada produk haple yang bagus nggak?,product_by_brand
+produk haple yang recommended apa ya?,product_by_brand
+recom produk haple,product_by_brand
+cari produk dari harlette,product_by_brand
+produk harlette,product_by_brand
+saya mau produk harlette,product_by_brand
+cari harlette,product_by_brand
+harlette dong,product_by_brand
+rekomendasi harlette dong,product_by_brand
+rekomendasi produk harlette,product_by_brand
+ada produk harlette yang bagus nggak?,product_by_brand
+produk harlette yang recommended apa ya?,product_by_brand
+recom produk harlette,product_by_brand
+cari produk dari kahf,product_by_brand
+produk kahf,product_by_brand
+saya mau produk kahf,product_by_brand
+cari kahf,product_by_brand
+kahf dong,product_by_brand
+rekomendasi kahf dong,product_by_brand
+rekomendasi produk kahf,product_by_brand
+ada produk kahf yang bagus nggak?,product_by_brand
+produk kahf yang recommended apa ya?,product_by_brand
+recom produk kahf,product_by_brand
+cari produk dari KAIE,product_by_brand
+produk KAIE,product_by_brand
+saya mau produk KAIE,product_by_brand
+cari KAIE,product_by_brand
+KAIE dong,product_by_brand
+rekomendasi KAIE dong,product_by_brand
+rekomendasi produk KAIE,product_by_brand
+ada produk KAIE yang bagus nggak?,product_by_brand
+produk KAIE yang recommended apa ya?,product_by_brand
+recom produk KAIE,product_by_brand
+cari produk dari kleveru,product_by_brand
+produk kleveru,product_by_brand
+saya mau produk kleveru,product_by_brand
+cari kleveru,product_by_brand
+kleveru dong,product_by_brand
+rekomendasi kleveru dong,product_by_brand
+rekomendasi produk kleveru,product_by_brand
+ada produk kleveru yang bagus nggak?,product_by_brand
+produk kleveru yang recommended apa ya?,product_by_brand
+recom produk kleveru,product_by_brand
+cari produk dari labore,product_by_brand
+produk labore,product_by_brand
+saya mau produk labore,product_by_brand
+cari labore,product_by_brand
+labore dong,product_by_brand
+rekomendasi labore dong,product_by_brand
+rekomendasi produk labore,product_by_brand
+ada produk labore yang bagus nggak?,product_by_brand
+produk labore yang recommended apa ya?,product_by_brand
+recom produk labore,product_by_brand
+cari produk dari NPure,product_by_brand
+produk NPure,product_by_brand
+saya mau produk NPure,product_by_brand
+cari NPure,product_by_brand
+NPure dong,product_by_brand
+rekomendasi NPure dong,product_by_brand
+rekomendasi produk NPure,product_by_brand
+ada produk NPure yang bagus nggak?,product_by_brand
+produk NPure yang recommended apa ya?,product_by_brand
+recom produk NPure,product_by_brand
+cari produk dari rose all day,product_by_brand
+produk rose all day,product_by_brand
+saya mau produk rose all day,product_by_brand
+cari rose all day,product_by_brand
+rose all day dong,product_by_brand
+rekomendasi rose all day dong,product_by_brand
+rekomendasi produk rose all day,product_by_brand
+ada produk rose all day yang bagus nggak?,product_by_brand
+produk rose all day yang recommended apa ya?,product_by_brand
+recom produk rose all day,product_by_brand
+cari produk dari scarlett,product_by_brand
+produk scarlett,product_by_brand
+saya mau produk scarlett,product_by_brand
+cari scarlett,product_by_brand
+scarlett dong,product_by_brand
+rekomendasi scarlett dong,product_by_brand
+rekomendasi produk scarlett,product_by_brand
+ada produk scarlett yang bagus nggak?,product_by_brand
+produk scarlett yang recommended apa ya?,product_by_brand
+recom produk scarlett,product_by_brand
+cari produk dari skin game,product_by_brand
+produk skin game,product_by_brand
+saya mau produk skin game,product_by_brand
+cari skin game,product_by_brand
+skin game dong,product_by_brand
+rekomendasi skin game dong,product_by_brand
+rekomendasi produk skin game,product_by_brand
+ada produk skin game yang bagus nggak?,product_by_brand
+produk skin game yang recommended apa ya?,product_by_brand
+recom produk skin game,product_by_brand
+cari produk dari tavi,product_by_brand
+produk tavi,product_by_brand
+saya mau produk tavi,product_by_brand
+cari tavi,product_by_brand
+tavi dong,product_by_brand
+rekomendasi tavi dong,product_by_brand
+rekomendasi produk tavi,product_by_brand
+ada produk tavi yang bagus nggak?,product_by_brand
+produk tavi yang recommended apa ya?,product_by_brand
+recom produk tavi,product_by_brand
+cari produk dari the originote,product_by_brand
+produk the originote,product_by_brand
+saya mau produk the originote,product_by_brand
+cari the originote,product_by_brand
+the originote dong,product_by_brand
+rekomendasi the originote dong,product_by_brand
+rekomendasi produk the originote,product_by_brand
+ada produk the originote yang bagus nggak?,product_by_brand
+produk the originote yang recommended apa ya?,product_by_brand
+recom produk the originote,product_by_brand
+cari produk dari true to skin,product_by_brand
+produk true to skin,product_by_brand
+saya mau produk true to skin,product_by_brand
+cari true to skin,product_by_brand
+true to skin dong,product_by_brand
+rekomendasi true to skin dong,product_by_brand
+rekomendasi produk true to skin,product_by_brand
+ada produk true to skin yang bagus nggak?,product_by_brand
+produk true to skin yang recommended apa ya?,product_by_brand
+recom produk true to skin,product_by_brand
+cari produk dari trueve,product_by_brand
+produk trueve,product_by_brand
+saya mau produk trueve,product_by_brand
+cari trueve,product_by_brand
+trueve dong,product_by_brand
+rekomendasi trueve dong,product_by_brand
+rekomendasi produk trueve,product_by_brand
+ada produk trueve yang bagus nggak?,product_by_brand
+produk trueve yang recommended apa ya?,product_by_brand
+recom produk trueve,product_by_brand
+cari produk dari wardah,product_by_brand
+produk wardah,product_by_brand
+saya mau produk wardah,product_by_brand
+cari wardah,product_by_brand
+wardah dong,product_by_brand
+rekomendasi wardah dong,product_by_brand
+rekomendasi produk wardah,product_by_brand
+ada produk wardah yang bagus nggak?,product_by_brand
+produk wardah yang recommended apa ya?,product_by_brand
+recom produk wardah,product_by_brand
+cari produk dari whitelab,product_by_brand
+produk whitelab,product_by_brand
+saya mau produk whitelab,product_by_brand
+cari whitelab,product_by_brand
+whitelab dong,product_by_brand
+rekomendasi whitelab dong,product_by_brand
+rekomendasi produk whitelab,product_by_brand
+ada produk whitelab yang bagus nggak?,product_by_brand
+produk whitelab yang recommended apa ya?,product_by_brand
+recom produk whitelab,product_by_brand
+cari produk dari YOU beauty,product_by_brand
+produk YOU beauty,product_by_brand
+saya mau produk YOU beauty,product_by_brand
+cari YOU beauty,product_by_brand
+YOU beauty dong,product_by_brand
+rekomendasi YOU beauty dong,product_by_brand
+rekomendasi produk YOU beauty,product_by_brand
+ada produk YOU beauty yang bagus nggak?,product_by_brand
+produk YOU beauty yang recommended apa ya?,product_by_brand
+recom produk YOU beauty,product_by_brand
+Skincare murah,product_by_price
+Skincare harga murah,product_by_price
+Skincare harga pelajar,product_by_price
+Skincare harga cocok buat pelajar,product_by_price
+Skincare yang murah,product_by_price
+Skincare yang harganya murah,product_by_price
+Skincare yang harganya cocok buat pelajar,product_by_price
+Skincare harga terjangkau,product_by_price
+Skincare yang harganya terjangkau,product_by_price
+Skincare yang harganya terjangkau pelajar,product_by_price
+Rekomendasi skincare murah,product_by_price
+Rekomendasi skincare harga murah,product_by_price
+Rekomendasi skincare harga pelajar,product_by_price
+Rekomendasi skincare harga cocok buat pelajar,product_by_price
+Rekomendasi skincare yang murah,product_by_price
+Rekomendasi skincare yang harganya murah,product_by_price
+Rekomendasi skincare yang harganya cocok buat pelajar,product_by_price
+Rekomendasi skincare harga terjangkau,product_by_price
+Rekomendasi skincare yang harganya terjangkau,product_by_price
+Rekomendasi skincare yang hargangan terjangkau pelajar,product_by_price
+Rekomendasi skincare yang affordable,product_by_price
+Rekomendasi skincare affordable,product_by_price
+Skincare affordable,product_by_price
+Skincare yang ramah kantong,product_by_price
+Skincare ramah kantong,product_by_price
+Rekomendasi skincare yang ramah kantong,product_by_price
+Rekomendasi skincare ramah kantong,product_by_price
+Skincare yang affordable,product_by_price
+produk murah,product_by_price
+produk harga murah,product_by_price
+produk harga pelajar,product_by_price
+produk harga cocok buat pelajar,product_by_price
+produk yang murah,product_by_price
+produk yang harganya murah,product_by_price
+produk yang harganya cocok buat pelajar,product_by_price
+produk harga terjangkau,product_by_price
+produk yang harganya terjangkau,product_by_price
+produk yang harganya terjangkau pelajar,product_by_price
+Rekomendasi produk murah,product_by_price
+Rekomendasi produk harga murah,product_by_price
+Rekomendasi produk harga pelajar,product_by_price
+Rekomendasi produk harga cocok buat pelajar,product_by_price
+Rekomendasi produk yang murah,product_by_price
+Rekomendasi produk yang harganya murah,product_by_price
+Rekomendasi produk yang harganya cocok buat pelajar,product_by_price
+Rekomendasi produk harga terjangkau,product_by_price
+Rekomendasi produk yang harganya terjangkau,product_by_price
+Rekomendasi produk yang hargangan terjangkau pelajar,product_by_price
+Rekomendasi produk yang affordable,product_by_price
+Rekomendasi produk affordable,product_by_price
+produk affordable,product_by_price
+produk yang ramah kantong,product_by_price
+produk ramah kantong,product_by_price
+Rekomendasi produk yang ramah kantong,product_by_price
+Rekomendasi produk ramah kantong,product_by_price
+produk yang affordable,product_by_price
+Ada produk yang murah nggak?,product_by_price
+Ada produk yang harganya murah nggak?,product_by_price
+Ada produk yang affordable nggak?,product_by_price
+Ada produk yang harganya terjangkau nggak?,product_by_price
+Ada alternatif lain?,ask_alternative
+Alternatif lain?,ask_alternative
+"Aku nggak cocok pake itu, ada alternatif lain?",ask_alternative
+"Aku nggak cocok pakai itu, ada alternatif lain?",ask_alternative
+"Aku nggak cocok menggunakan itu, ada alternatif lain?",ask_alternative
+"Aku gak cocok pake itu, ada alternatif lain?",ask_alternative
+"Aku gak cocok pakai itu, ada alternatif lain?",ask_alternative
+"Aku gak cocok menggunakan itu, ada alternatif lain?",ask_alternative
+"Aku tidak cocok pake itu, ada alternatif lain?",ask_alternative
+"Aku tidak cocok pakai itu, ada alternatif lain?",ask_alternative
+"Aku tidak cocok menggunakan itu, ada alternatif lain?",ask_alternative
+"Saya nggak cocok pake itu, ada alternatif lain?",ask_alternative
+"Saya nggak cocok pakai itu, ada alternatif lain?",ask_alternative
+"Saya nggak cocok menggunakan itu, ada alternatif lain?",ask_alternative
+"Saya gak cocok pake itu, ada alternatif lain?",ask_alternative
+"Saya gak cocok pakai itu, ada alternatif lain?",ask_alternative
+"Saya gak cocok menggunakan itu, ada alternatif lain?",ask_alternative
+"Saya tidak cocok pake itu, ada alternatif lain?",ask_alternative
+"Saya tidak cocok pakai itu, ada alternatif lain?",ask_alternative
+"Sata tidak cocok menggunakan itu, ada alternatif lain?",ask_alternative
+Ada alternatif yang sejenis?,ask_alternative
+Ada produk lain?,ask_alternative
+produk lain?,ask_alternative
+"Aku nggak cocok pake itu, ada produk lain?",ask_alternative
+"Aku nggak cocok pakai itu, ada produk lain?",ask_alternative
+"Aku nggak cocok menggunakan itu, ada produk lain?",ask_alternative
+"Aku gak cocok pake itu, ada produk lain?",ask_alternative
+"Aku gak cocok pakai itu, ada produk lain?",ask_alternative
+"Aku gak cocok menggunakan itu, ada produk lain?",ask_alternative
+"Aku tidak cocok pake itu, ada produk lain?",ask_alternative
+"Aku tidak cocok pakai itu, ada produk lain?",ask_alternative
+"Aku tidak cocok menggunakan itu, ada produk lain?",ask_alternative
+"Saya nggak cocok pake itu, ada produk lain?",ask_alternative
+"Saya nggak cocok pakai itu, ada produk lain?",ask_alternative
+"Saya nggak cocok menggunakan itu, ada produk lain?",ask_alternative
+"Saya gak cocok pake itu, ada produk lain?",ask_alternative
+"Saya gak cocok pakai itu, ada produk lain?",ask_alternative
+"Saya gak cocok menggunakan itu, ada produk lain?",ask_alternative
+"Saya tidak cocok pake itu, ada produk lain?",ask_alternative
+"Saya tidak cocok pakai itu, ada produk lain?",ask_alternative
+"Sata tidak cocok menggunakan itu, ada produk lain?",ask_alternative
+Ada produk yang sejenis?,ask_alternative
+Ada opsi lain?,ask_alternative
+opsi lain?,ask_alternative
+"Aku nggak cocok pake itu, ada opsi lain?",ask_alternative
+"Aku nggak cocok pakai itu, ada opsi lain?",ask_alternative
+"Aku nggak cocok menggunakan itu, ada opsi lain?",ask_alternative
+"Aku gak cocok pake itu, ada opsi lain?",ask_alternative
+"Aku gak cocok pakai itu, ada opsi lain?",ask_alternative
+"Aku gak cocok menggunakan itu, ada opsi lain?",ask_alternative
+"Aku tidak cocok pake itu, ada opsi lain?",ask_alternative
+"Aku tidak cocok pakai itu, ada opsi lain?",ask_alternative
+"Aku tidak cocok menggunakan itu, ada opsi lain?",ask_alternative
+"Saya nggak cocok pake itu, ada opsi lain?",ask_alternative
+"Saya nggak cocok pakai itu, ada opsi lain?",ask_alternative
+"Saya nggak cocok menggunakan itu, ada opsi lain?",ask_alternative
+"Saya gak cocok pake itu, ada opsi lain?",ask_alternative
+"Saya gak cocok pakai itu, ada opsi lain?",ask_alternative
+"Saya gak cocok menggunakan itu, ada opsi lain?",ask_alternative
+"Saya tidak cocok pake itu, ada opsi lain?",ask_alternative
+"Saya tidak cocok pakai itu, ada opsi lain?",ask_alternative
+"Sata tidak cocok menggunakan itu, ada opsi lain?",ask_alternative
+Ada opsi yang sejenis?,ask_alternative
+Selain itu ada lagi nggak?,ask_alternative
+Selain itu ada nggak?,ask_alternative
+Selain itu?,ask_alternative
+Rekomendasi lainnya dong,ask_alternative
+Rekomendasi lainnya,ask_alternative
+Kasih pilihan lain dong,ask_alternative
+Ada lagi nggak?,ask_alternative
+Ada lagi?,ask_alternative
+Selain itu?,ask_alternative
+Ada saran lain?,ask_alternative
+Saran lain?,ask_alternative
+Ada saran lain nggak?,ask_alternative
+Ada saran yang sejenis?,ask_alternative
+Lainnya,ask_alternative
+Selain itu,ask_alternative
+Pilihan lain?,ask_alternative
+Ada pilihan lain?,ask_alternative
+Terima kasih,goodbye
+Makasih,goodbye
+Makasih ya!,goodbye
+Thanks!,goodbye
+Thank you,goodbye
+Oke,goodbye
+Sudah cukup,goodbye
+Thx,goodbye
+Tq,goodbye
+Oke,goodbye
+Makasih infonya,goodbye
+Oke makasih infonya,goodbye
+"Sip, makasih",goodbye
+Sip,goodbye
+Sudah jelas,goodbye
+"Sudah jelas, makasih",goodbye
+Sip thx,goodbye
+Oke itu saja,goodbye
+Cukup,goodbye
+Makasih banyak,goodbye
+Trims,goodbye
+Sangat membantu,goodbye
+"Sangat membantu, terima kasih",goodbye
+Oke deh,goodbye
+Siap,goodbye
+Noted,goodbye
+"Noted, thanks",goodbye
+"Noted, thx",goodbye
+Udah,goodbye
+Sudah,goodbye
+Selesai,goodbye
+Ok kak,goodbye
+Terimakasih banyak,goodbye
+Nanti aku tanya lagi,goodbye
+"Baik, terima kasih",goodbye
+"Ok, noted",goodbye
+Makasih bantuannya,goodbye
+Sudah terjawab semua,goodbye
+Nggak ada lagi,goodbye
+Itu dulu saja,goodbye
+Itu saja dulu,goodbye
+Itu dulu aja,goodbye
+Itu aja dulu,goodbye
+Itu aja,goodbye
+Itu dulu,goodbye
+"Sip, makasih",goodbye
+Sudah kok,goodbye
+Sdh,goodbye
+Dah,goodbye
+Okee,goodbye

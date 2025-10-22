@@ -1,0 +1,9 @@
+# File: nlp_midterm/endpoints.yml
+
+# Endpoint untuk server aksi kustom
+action_endpoint:
+  url: "http://localhost:5055/webhook"
+
+# Endpoint untuk server NLU eksternal
+nlu:
+  url: "http://localhost:8000/parse" 
